@@ -1,0 +1,297 @@
+/* ═══════════════════════════════════════════════════════
+   API Test Runner — Styles
+   ═══════════════════════════════════════════════════════ */
+
+.panel-description {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* ── Detect Button ──────────────────────────────────── */
+.btn-generate.btn-detect {
+  background: linear-gradient(135deg, #6c63ff, #a78bfa);
+}
+
+.btn-generate.btn-detect:hover {
+  box-shadow: 0 6px 20px rgba(108, 99, 255, 0.35);
+}
+
+.btn-generate.btn-run {
+  background: linear-gradient(135deg, #00b894, #00cec9);
+}
+
+.btn-generate.btn-run:hover {
+  box-shadow: 0 6px 20px rgba(0, 184, 148, 0.35);
+}
+
+/* ── Detection Results Section ──────────────────────── */
+.detect-results {
+  margin-top: 24px;
+  animation: fadeSlideIn 0.3s ease;
+}
+
+.detect-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.detect-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0;
+}
+
+.detect-repo-tag {
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-family: var(--mono);
+  background: rgba(108, 99, 255, 0.12);
+  color: var(--primary);
+  word-break: break-all;
+}
+
+.detect-custom {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+/* ── Framework Cards ────────────────────────────────── */
+.framework-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fw-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.fw-card:hover {
+  border-color: var(--primary);
+  background: var(--surface-hover);
+}
+
+.fw-card--selected {
+  border-color: var(--accent);
+  background: rgba(0, 212, 170, 0.06);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.fw-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.fw-card-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.fw-conf {
+  padding: 2px 10px;
+  border-radius: 99px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.fw-conf--high { background: rgba(81, 207, 102, 0.15); color: var(--success); }
+.fw-conf--medium { background: rgba(255, 217, 61, 0.15); color: var(--warning); }
+.fw-conf--low { background: rgba(255, 107, 107, 0.12); color: var(--danger); }
+
+.fw-card-meta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.fw-meta-item {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding: 2px 8px;
+  background: rgba(108, 99, 255, 0.08);
+  border-radius: 4px;
+  font-family: var(--mono);
+}
+
+.fw-card-cmd {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 14px;
+  margin-bottom: 8px;
+}
+
+.fw-card-cmd code {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+
+.fw-card-files {
+  margin-top: 8px;
+}
+
+.fw-card-files summary {
+  font-size: 0.78rem;
+  color: var(--primary);
+  cursor: pointer;
+  font-weight: 500;
+  padding: 4px 0;
+}
+
+.fw-card-files summary:hover {
+  text-decoration: underline;
+}
+
+.fw-card-files ul {
+  list-style: none;
+  padding: 8px 0 0;
+  margin: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.fw-card-files ul li {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  padding: 3px 10px;
+  border-left: 2px solid var(--border);
+  margin-bottom: 2px;
+}
+
+.fw-card-files ul li.fw-more {
+  color: var(--primary);
+  font-style: italic;
+  border-left-color: var(--primary);
+}
+
+.fw-empty {
+  text-align: center;
+  padding: 32px 20px;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+}
+
+.fw-empty p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.fw-empty-hint {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+
+/* ── Test Results ───────────────────────────────────── */
+.test-results {
+  margin-top: 24px;
+  animation: fadeSlideIn 0.3s ease;
+}
+
+.results-summary {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  margin-bottom: 12px;
+}
+
+.results-summary-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.results-summary-title h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0;
+}
+
+.results-fw-tag {
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-family: var(--mono);
+  background: rgba(108, 99, 255, 0.12);
+  color: var(--primary);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.results-stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.results-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 16px;
+  border-radius: 99px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.results-stat span { font-size: 1.1rem; }
+
+.results-stat--pass { background: rgba(81, 207, 102, 0.12); color: var(--success); }
+.results-stat--fail { background: rgba(255, 107, 107, 0.12); color: var(--danger); }
+.results-stat--skip { background: rgba(255, 217, 61, 0.12); color: var(--warning); }
+.results-stat--error { background: rgba(255, 107, 107, 0.08); color: #ff9999; }
+.results-stat--time { background: rgba(108, 99, 255, 0.1); color: var(--primary); }
+.results-stat--exit { background: rgba(139, 143, 163, 0.1); color: var(--text-muted); }
+
+/* ── Progress Bar ───────────────────────────────────── */
+.results-bar-container {
+  display: flex;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--border);
+  margin-bottom: 24px;
+}
+
+.results-bar {
+  height: 100%;
+  transition: width 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.results-bar--pass { background: var(--success); }
+.results-bar--fail { background: var(--danger); }
+.results-bar--skip { background: var(--warning); }
+
+/* ── Responsive ─────────────────────────────────────── */
+@media (max-width: 768px) {
+  .detect-header { flex-direction: column; align-items: flex-start; }
+  .results-stats { gap: 8px; }
+  .fw-card { padding: 14px 16px; }
+}
