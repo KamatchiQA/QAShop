@@ -39,7 +39,7 @@ Playwright-based automated smoke testing with intelligent crawling:
 - **HTML report generation** — detailed report with screenshots, pass/fail summary, and timing data
 - **Live streaming** — real-time execution logs via Server-Sent Events (SSE)
 
-### 3. API Test Runner
+### 3. API Testing
 
 Auto-detects and executes tests from any repository (local path or Git URL):
 
@@ -174,14 +174,14 @@ QA Oneshop Stop/
 │   ├── qahub.html                  # Landing page / QA Hub
 │   ├── index.html                  # BDD Generator UI
 │   ├── smoketest.html              # Smoke Test Suite UI
-│   └── apitest.html                # API Test Runner UI
+│   └── apitest.html                # API Testing UI
 │
 ├── static/
 │   ├── style.css                   # Global styles
 │   ├── app.js                      # BDD Generator frontend logic
 │   ├── smoketest.js                # Smoke Test frontend logic
-│   ├── apitest.js                  # API Test Runner frontend logic
-│   └── apitest.css                 # API Test Runner styles
+│   ├── apitest.js                  # API Testing frontend logic
+│   └── apitest.css                 # API Testing styles
 │
 └── output/                         # Generated .feature files, reports, screenshots
 ```
@@ -231,7 +231,7 @@ POST /api/smoketest/execute
 
 SSE stream delivers real-time logs, crawl data, scenario updates, and check results.
 
-### API Test Runner
+### API Testing
 
 ```
 POST /api/apitest/detect        # Detect frameworks in a repository
